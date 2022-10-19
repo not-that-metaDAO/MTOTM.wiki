@@ -1,12 +1,6 @@
-MTOTM community meetings
+MTOTM Overview
 
-First meeting agenda here. 
-
-- review juicebox proposal 
-
-
-Backlog topics to swap in for further meetings
-- use of https://eips.ethereum.org/EIPS/eip-3525
-
-
-This will moved to a sub page for side navigation after the first meeting is completed. 
+- [Strategy](https://not-that-metadao.github.io/MTOTM/)
+- [Project](/not-that-metaDAO/MTOTM)
+- [Communication](https://discord.gg/KKT2brrZx9)
+- [Meetings](/meetings/)

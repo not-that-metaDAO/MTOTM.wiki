@@ -1,7 +1,0 @@
-attendees: ...
-
-agenda:
-- 
-
-notes:
-- 
