@@ -1,6 +1,6 @@
 - [MTOTM home](https://github.com/not-that-metaDAO/MTOTM/wiki)
-- [Meeting 21 Oct 2022](/meetings/meeting-21oct2022.md)
-- [Meeting 14 Oct 2022](/meetings/meeting-14oct2022.md)
+- [Meeting 21 Oct 2022](/not-that-metaDAO/MTOTM/wiki/meetings/meeting-21oct2022.md)
+- [Meeting 14 Oct 2022](/not-that-metaDAO/MTOTM/wiki/meetings/meeting-14oct2022.md)
 - Meeting 07 Oct 2022
 - Meeting 30 Sep 2022
 - Meeting 23 Sep 2022
