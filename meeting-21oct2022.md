@@ -1,4 +1,8 @@
 attendees: ...
+Evan Powell
+Sean Roberts
+Colin McNamara
+Michael Maher 
 
 agenda:
 - outstanding grant proposals
