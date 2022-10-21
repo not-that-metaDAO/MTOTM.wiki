@@ -15,4 +15,29 @@ agenda:
 
 
 notes:
-- ...
+### MetaCartel / Molock grants effectively frozen for the winter
+## outstanding grant proposals
+### Google sheets created tracking grants that were applicable / not applicable - https://docs.google.com/document/d/1dMAf2VuAJQIqBWC9dw51ilKgNGs-_4SW/
+https://docs.google.com/spreadsheets/d/1rsfCYQbp5GwobOrDB7OY6ujWcr0gFsiTHktVrQUEwog/edit#gid=0
+* Juicebox - Denied - Community wants more specific data
+* AAve - Denied, May think that we are out of scope
+* HoneyDAO - In progress
+* Alchemy - We are using a project. We need to use Alchemy when we are launching a DAPP. For consistent interactions, we need to use the Alchemy node for establishment. Commonly used in javascript libraries. We are in contact with their API. 
+* DLAB - in progress they are offering mentorships
+* Kraken - Initial contact, email sent
+* MetaCartel - Not doing any new projects during the crypto winter
+* VectorDAO 
+* GitCoin - opening in less than one month. Currently transitioning to enabling other projects to run Grants Rounds. The future round is likely to be centered around open source.
+### Hackathons - May look into funding hackathons to grab the attention of other groups
+### Digital whiteboard of Stories - Add digital whiteboards to the agenda
+### Output to creating shared amplification around posts
+### Review 
+
+
+
+## Actions 
+* **Action** - @colinmcnamara to create NotThatMetaDAO Shared google calendar - https://calendar.google.com/calendar/u/1?cid=Y180OWYxMDc0NWMyMWJlZDVhZjkyYzBiZDE5MTEwZmIxN2Q1Y2I2M2M0NjM0YTIzNzBmNzlhNjBhZWQ3ZGQ3NjYxQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20
+Events sent to the calendar will auto-populate
+* **Action** Add a digital whiteboard to next week's agenda
+* **Action** 
+
