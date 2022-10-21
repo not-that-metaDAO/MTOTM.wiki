@@ -31,7 +31,7 @@ https://docs.google.com/spreadsheets/d/1rsfCYQbp5GwobOrDB7OY6ujWcr0gFsiTHktVrQUE
 ### Hackathons - May look into funding hackathons to grab the attention of other groups
 ### Digital whiteboard of Stories - Add digital whiteboards to the agenda
 ### Output to creating shared amplification around posts
-### Review 
+### Review existing public grants that may be applicable to Web3 public goods development
 
 
 
@@ -39,5 +39,5 @@ https://docs.google.com/spreadsheets/d/1rsfCYQbp5GwobOrDB7OY6ujWcr0gFsiTHktVrQUE
 * **Action** - @colinmcnamara to create NotThatMetaDAO Shared google calendar - https://calendar.google.com/calendar/u/1?cid=Y180OWYxMDc0NWMyMWJlZDVhZjkyYzBiZDE5MTEwZmIxN2Q1Y2I2M2M0NjM0YTIzNzBmNzlhNjBhZWQ3ZGQ3NjYxQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20
 Events sent to the calendar will auto-populate
 * **Action** Add a digital whiteboard to next week's agenda
-* **Action** 
+bMgy&aLC'=L=* **Action** Find team time for Whiteboarding
 
