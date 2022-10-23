@@ -1,7 +1,5 @@
 MTOTM Overview
 
-- [Strategy](https://not-that-metadao.github.io/MTOTM/)
+- [Overview](https://not-that-metadao.github.io/MTOTM/)
 - [Project](/not-that-metaDAO/MTOTM)
-- Communication
-  - [Join](https://discord.gg/KKT2brrZx9)
-  - [MTOTM channel](https://discord.com/channels/1023701873183695009/1023702016465309738)
+- [Work in Progress as a whiteboard](https://miro.com/app/board/uXjVPSy6fCU=/?share_link_id=284329579797)
